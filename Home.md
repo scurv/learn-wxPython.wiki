@@ -92,18 +92,48 @@ Descriptions here will be from the help() from the wx module.
 >     or CSS, but it is relatively lightweight and has no platform dependencies.  It
 >     is suitable for displaying simple HTML documents, such as the application's
 >     documentation or built-in help pages.
->     
->            note:: Due to some internal dynamic initialization in wxWidgets, this
->               module should be imported **before** the :class:wx.App object is
->               created.
+>
+      **note:: Due to some internal dynamic initialization in wxWidgets, this**
+      **module should be imported **before** the :class:wx.App object is created.******
+
+
 ***
 ***
 
 
-## html2
+> ## html2
+> Help on module wx.html2 in wx:
+
+> NAME
+>     wx.html2
+
+> DESCRIPTION
+>     The wx.html2 module includes a widget class and supporting classes that
+>     wraps native browser components on the system, therefore providing a fully
+>     featured HTML rendering component including the latest HTML, Javascript and
+>     CSS standards. Since platform-specific back-ends are used (Microsoft Trident,
+>     WebKit webView, etc.) there will be some difference in ability and behaviors,
+>     but these classes will minimize those differences as much as possible.
+
+***
+***
 ## lib
+> pure-Python library of widgets
+***
+***
 ## media
+> The wx.media module provides a widget class that allows displaying various
+> types of media, such as video and audio files and streaming, using native
+> system components.  The wxWidgets media classes are an optional part of the
+> build so it may not always be available on your build of wxPython.
+***
+***
+
+
 ## msw
+>This module contains a few classes that are only available on Windows.
+***
+***
 ## propgrid
 ## py
 ## richtext
