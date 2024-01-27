@@ -69,7 +69,37 @@ Descriptions here will be from the help() from the wx module.
 ***
 ***
 ## grid
+> Help on module wx.grid in wx:
+
+> NAME
+>     wx.grid
+>
+> DESCRIPTION
+>     The Grid and related classes in this module provide functionality similar to a
+>     spreadsheet, where the application can display rows and columns of data of
+>     various types, which the user can edit and otherwise interact with.
+***
+***
 ## html
+> Help on module wx.html in wx:
+>
+> NAME
+>     wx.html
+>
+> DESCRIPTION
+>     This module contains a widget class and supporting classes for a generic HTML
+>     renderer.  It supports only a subset of the HTML standards, and no Javascript
+>     or CSS, but it is relatively lightweight and has no platform dependencies.  It
+>     is suitable for displaying simple HTML documents, such as the application's
+>     documentation or built-in help pages.
+>     
+>            note:: Due to some internal dynamic initialization in wxWidgets, this
+>               module should be imported **before** the :class:wx.App object is
+>               created.
+***
+***
+
+
 ## html2
 ## lib
 ## media
