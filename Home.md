@@ -139,30 +139,78 @@ Descriptions here will be from the help() from the wx module.
 ***
 ***
 ## py
-
+> Help on package wx.py in wx:
+>
+> NAME
+>     wx.py - The py package, formerly the PyCrust package.
 ***
 ***
 ## richtext
+> Help on module wx.richtext in wx:
+>
+> NAME
+>     wx.richtext
+>
+> DESCRIPTION
+>     The :class:`RichTextCtrl` is a generic, ground-up implementation of a rich
+>     text control capable of showing multiple text styles and images.  This module
+>     contains the control and many supporting classes needed for using the features
+>     of the :class:`RichTextCtrl`.
+    
+_**    .. note:: Due to some internal dynamic initialization in wxWidgets, this**_
+              _**module should be imported **before** the :class:`wx.App` object is**_
+              _**created.**_
 
 ***
 ***
 ## stc
-
+> """
+> The :ref:`wx.stc.StyledTextCrtl` class provided by this module is a text widget
+> primarily intended for use as a syntax highlighting source code editor.  It is
+> based on the popular Scintilla widget.
+> """
 ***
 ***
-## svg
+> ## svg
+> Help on package wx.svg in wx:
 
+> NAME
+>     wx.svg
+
+> DESCRIPTION
+>     The classes in this package facilitate the parsing, normalizing, drawing and
+>     rasterizing of Scalable Vector Graphics (SVG) images. The primary interface to
+>     this functionality is via the :class:`wx.svg.SVGimage` class, which provides
+>     various integrations with wxPython. It, in turn, uses a set of wrappers around
+>     the NanoSVG library (https://github.com/memononen/nanosvg) to do the low-level
+>     work. There are a few features defined in the SVG spec that are not supported,
+>     but all the commonly used ones seem to be there.
 ***
 ***
 ## tools
-
+> Help on package wx.tools in wx:
+>
+> NAME
+>     wx.tools - Some useful tools and utilities for wxPython.
+>
+> PACKAGE CONTENTS
+>     dbg
+>     genaxmodule
+>     helpviewer
+>     img2img
+>     img2png
+>     img2py
+>     img2xpm
+>     pywxrc
+>     wxget
+>     wxget_docs_demo
 ***
 ***
 ## xml
-
+>Some simple XML classes for use with XRC
 ***
 ***
 ## xrc
-
+>Classes for loading widgets and layout from XML
 ***
 ***
