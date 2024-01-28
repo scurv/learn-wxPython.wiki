@@ -1,10 +1,13 @@
 Widgets as sifted by
-`import wx as wx`
 
-`for i in vars(wx):`
-    `x = vars(wx)[i]`
-    `if "GetDPI" in dir(x):`
-        `print(x.__name__)`
+````
+import wx as wx
+
+for i in vars(wx):
+    x = vars(wx)[i]
+    if "GetDPI" in dir(x):
+        print(x.__name__)
+````
 
 1. ActivityIndicator
 1. AnyButton
