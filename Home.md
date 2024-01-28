@@ -101,7 +101,7 @@ Descriptions here will be from the help() from the wx module.
 ***
 
 
-> ## html2
+## html2
 > Help on module wx.html2 in wx:
 
 > NAME
@@ -135,10 +135,34 @@ Descriptions here will be from the help() from the wx module.
 ***
 ***
 ## propgrid
+>PropertyGrid and related classes for editing a grid of name/value pairs.
+***
+***
 ## py
+
+***
+***
 ## richtext
+
+***
+***
 ## stc
+
+***
+***
 ## svg
+
+***
+***
 ## tools
+
+***
+***
 ## xml
+
+***
+***
 ## xrc
+
+***
+***
